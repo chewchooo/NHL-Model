@@ -1,0 +1,1 @@
+window.NHL_EDGE_META={"generated":"2026-12-12T10:13:18","slateDate":"2026-12-12","season":20262027,"xgModel":"boosted","counts":{"games":13,"corpusGames":4705,"skaters":530,"goalies":55},"freshness":{"ok":true,"asof":"2026-12-12","from":"2026-12-09","checked":18,"missing":[],"allowStale":false}};
